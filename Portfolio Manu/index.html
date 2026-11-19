@@ -1,56 +1,538 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <title>Home | Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manupriya - Computer Science and Engineering Graduate and Aspiring Java Full Stack Developer">
+
+    <title>Manupriya | Java Full Stack Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-<nav>
-  <div class="logo">
-  <a href="index.html">
-    <img src="Images/m logo.jpg" alt="Logo" />
-  </a>
-</div>
+    <!-- BACKGROUND -->
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <div class="background-glow glow-three"></div>
 
-  <ul>
-    <li><a href="index.html">HOME</a></li>
-    <li><a href="about.html">ABOUT ME</a></li>
-    <li><a href="skills.html">SKILLS</a></li>
-    <li><a href="projects.html">PROJECTS</a></li>
-    <li><a href="contact.html">CONTACT ME</a></li>
-  </ul>
-</nav>
+    <!-- NAVBAR -->
+    <header class="navbar">
 
-<main>
-  <section class="hero">
-    <h1>MANUPRIYA</h1>
-    <h2>Frontend Developer</h2>
-    <p>
-      I’m a frontend developer passionate about crafting clean, interactive, and user-friendly web applications using HTML, CSS, JavaScript, and React
-      <br><br>
-      I love transforming ideas into seamless digital experiences and continuously push myself to learn, improve, and create.
-    </p>
-    <a href="Manupriya Resume.pdf" class="btn">Download Resume</a>
-  </section>
-</main>
+        <a href="#home" class="logo">
+            <img src="images/m logo.jpg" alt="Manupriya Logo">
+            <span>Manupriya<span class="pink">.</span></span>
+        </a>
 
-<footer>
-  <p>&copy; 2025 All rights reserved.</p>
+        <nav>
+            <ul>
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
 
-  <div class="social-links">
-    <a href="http://www.linkedin.com/in/manupriya-mogaveer" target="_blank">
-      <img src="images/linkedin.png" alt="LinkedIn" /> 
-    </a>
-    <a href="https://github.com/Manupriya963" target="_blank">
-      <img src="images/github.png" alt="GitHub" /> 
-    </a>
-    <a href="mailto:manupriyamanjunatha2004@gmail.com">
-      <img src="images/email.png" alt="Email" /> 
-    </a>
-  </div>
-</footer>
+        <a href="#contact" class="nav-button">Let's Talk <span>↗</span></a>
+
+    </header>
+
+
+    <main>
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <section class="hero cyber-hero" id="home">
+
+            <!-- LEFT CONTENT -->
+            <div class="cyber-content">
+
+                <div class="cyber-badge">
+                    <span>&lt;/&gt;</span>
+                    JAVA FULL STACK DEVELOPER
+                </div>
+
+                <p class="cyber-intro">Hello, I'm</p>
+
+                <h1>
+                    <span>Manupriya</span>
+                </h1>
+
+                <h2>
+                    Aspiring <strong>Java Full Stack Developer</strong>
+                </h2>
+
+                <p class="cyber-description">
+                    I enjoy turning ideas into practical, user-friendly web
+                    applications. I am passionate about building responsive
+                    frontends, developing backend applications with Java,
+                    and working with databases to create complete web solutions.
+                </p>
+
+                <div class="cyber-buttons">
+
+                    <a href="#projects" class="cyber-primary-btn">
+                        Explore My Work <span>↗</span>
+                    </a>
+
+                    <a href="#contact" class="cyber-outline-btn">
+                        Contact Me
+                    </a>
+
+                </div>
+
+                <div class="cyber-social">
+
+                    <span>Connect With Me</span>
+
+                    <div class="cyber-social-links">
+
+                        <a href="https://www.linkedin.com/in/manupriya-mogaveer/"
+                           target="_blank" rel="noopener noreferrer"
+                           aria-label="LinkedIn">in</a>
+
+                        <a href="https://github.com/Manupriya963"
+                           target="_blank" rel="noopener noreferrer"
+                           aria-label="GitHub">⌘</a>
+
+                        <a href="mailto:manupriyamanjunatha2004@gmail.com"
+                           aria-label="Email">✉</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT PROFILE VISUAL -->
+            <div class="cyber-visual">
+
+                <div class="cyber-orbit orbit-a"></div>
+                <div class="cyber-orbit orbit-b"></div>
+                <div class="cyber-orbit orbit-c"></div>
+
+                <!-- PROFILE IMAGE -->
+                <div class="cyber-portrait">
+                    <div class="portrait-inner">
+                        <img src="images/manupriya.png" alt="Manupriya">
+                    </div>
+                </div>
+
+                <!-- JAVA CARD -->
+                <div class="cyber-card java-card">
+                    <span class="cyber-card-icon">☕</span>
+                    <div>
+                        <h3>Java Developer</h3>
+                        <p>Core Java · OOP · JDBC</p>
+                    </div>
+                </div>
+
+                <!-- CREATIVE CARD -->
+                <div class="cyber-card creative-card">
+                    <span class="cyber-card-icon">✧</span>
+                    <div>
+                        <h3>Creative Mind</h3>
+                        <p>Building with passion</p>
+                    </div>
+                </div>
+
+                <!-- FRONTEND CARD -->
+                <div class="cyber-card frontend-card">
+                    <span class="cyber-card-icon">&lt;/&gt;</span>
+                    <div>
+                        <h3>Frontend Explorer</h3>
+                        <p>HTML · CSS · JavaScript</p>
+                    </div>
+                </div>
+
+                <!-- SQL CARD -->
+                <div class="cyber-card sql-card">
+                    <span class="cyber-card-icon">▤</span>
+                    <div>
+                        <h3>SQL Enthusiast</h3>
+                        <p>Data · Queries · DBMS</p>
+                    </div>
+                </div>
+
+                <!-- PROBLEM SOLVER CARD -->
+                <div class="cyber-card problem-card">
+                    <span class="cyber-card-icon">✧</span>
+                    <div>
+                        <h3>Problem Solver</h3>
+                        <p>Think · Solve · Create</p>
+                    </div>
+                </div>
+
+                <!-- PLATFORM -->
+                <div class="cyber-platform">
+                    <div class="platform-ring ring-one"></div>
+                    <div class="platform-ring ring-two"></div>
+                    <span>CODE · CREATE · INNOVATE</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT SECTION ================= -->
+
+        <section class="section about-section" id="about">
+
+            <div class="section-heading">
+
+                <span class="section-label">01 / GET TO KNOW ME</span>
+
+                <h2>
+                    More Than Just <span class="gradient-text">Code.</span>
+                </h2>
+
+                <p>
+                    A curious mind, a creative approach, and a passion for building with technology.
+                </p>
+
+            </div>
+
+            <div class="about-card">
+
+                <div class="about-number">01</div>
+
+                <div class="about-content">
+
+                    <h3>Where creativity meets technology.</h3>
+
+                    <p>
+                        I am a Computer Science and Engineering graduate with a passion
+                        for technology and a curiosity to turn ideas into meaningful
+                        digital experiences. I aspire to grow as a Java Full Stack
+                        Developer, exploring the perfect blend of creativity and logic
+                        in web development. I enjoy crafting visually appealing and
+                        responsive user interfaces using HTML, CSS, and JavaScript,
+                        while also exploring backend development with Java and
+                        database management using SQL. For me, every line of code
+                        is an opportunity to learn, every challenge is a chance
+                        to improve, and every project is a step towards becoming
+                        a better developer.
+                    </p>
+
+                    <div class="about-tags">
+                        <span>Java Full Stack</span>
+                        <span>Frontend Development</span>
+                        <span>SQL & Databases</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SKILLS SECTION ================= -->
+
+        <section class="section skills-section" id="skills">
+
+            <div class="section-heading">
+
+                <span class="section-label">02 / MY EXPERTISE</span>
+
+                <h2>
+                    My Tech <span class="gradient-text">Stack.</span>
+                </h2>
+
+                <p>
+                    Technologies and tools I work with and continue to explore.
+                </p>
+
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <span class="skill-icon">☕</span>
+                    <h3>Core Java</h3>
+                    <p>Java fundamentals and programming.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">◇</span>
+                    <h3>OOP Concepts</h3>
+                    <p>Object-oriented programming principles.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">▤</span>
+                    <h3>Java Collections</h3>
+                    <p>Working with Java collection frameworks.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">⌘</span>
+                    <h3>JDBC</h3>
+                    <p>Connecting Java applications with databases.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">▦</span>
+                    <h3>SQL</h3>
+                    <p>Database queries and data handling.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">▣</span>
+                    <h3>DBMS</h3>
+                    <p>Database management fundamentals.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">&lt;/&gt;</span>
+                    <h3>HTML5</h3>
+                    <p>Structuring modern web pages.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">✧</span>
+                    <h3>CSS3</h3>
+                    <p>Responsive layouts and styling.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">JS</span>
+                    <h3>JavaScript</h3>
+                    <p>Interactive web experiences.</p>
+                </div>
+
+                <div class="skill-card learning-card">
+                    <span class="skill-icon">❖</span>
+                    <h3>Spring Boot</h3>
+                    <p>Currently learning.</p>
+                    <span class="learning-label">LEARNING</span>
+                </div>
+
+                <div class="skill-card learning-card">
+                    <span class="skill-icon">⇄</span>
+                    <h3>REST APIs</h3>
+                    <p>Currently learning.</p>
+                    <span class="learning-label">LEARNING</span>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">⑂</span>
+                    <h3>Git & GitHub</h3>
+                    <p>Version control and collaboration.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROJECTS SECTION ================= -->
+
+        <section class="section projects-section" id="projects">
+
+            <div class="section-heading">
+
+                <span class="section-label">03 / SELECTED WORK</span>
+
+                <h2>
+                    Things I've <span class="gradient-text">Built.</span>
+                </h2>
+
+                <p>
+                    A selection of projects and ideas I've worked on.
+                </p>
+
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- PROJECT 01 -->
+                <article class="project-card">
+
+                    <div class="project-top">
+                        <span class="project-index">PROJECT 01</span>
+                        <span class="project-symbol">↗</span>
+                    </div>
+
+                    <div class="project-visual expense-visual">
+                        <span class="visual-symbol">₹</span>
+                        <span class="visual-decoration">EXPENSE TRACKER</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>Expense Tracker</h3>
+
+                        <p>
+                            A personal finance application concept designed to
+                            help users manage and track their expenses.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Java</span>
+                            <span>SQL</span>
+                            <span>JDBC</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 02 -->
+                <article class="project-card">
+
+                    <div class="project-top">
+                        <span class="project-index">PROJECT 02</span>
+                        <span class="project-symbol">↗</span>
+                    </div>
+
+                    <div class="project-visual grama-visual">
+                        <span class="visual-symbol">⌂</span>
+                        <span class="visual-decoration">DIGITAL VILLAGE</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>Grama Khata</h3>
+
+                        <p>
+                            A project focused on digitizing village-level
+                            records and making record management more accessible.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Village Records</span>
+                            <span>Digitalization</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 03 -->
+                <article class="project-card">
+
+                    <div class="project-top">
+                        <span class="project-index">PROJECT 03</span>
+                        <span class="project-symbol">↗</span>
+                    </div>
+
+                    <div class="project-visual portfolio-visual">
+                        <span class="visual-symbol">&lt;/&gt;</span>
+                        <span class="visual-decoration">MY DIGITAL SPACE</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>Personal Portfolio</h3>
+
+                        <p>
+                            A personal website showcasing my background,
+                            technical skills, projects, and contact information.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT SECTION ================= -->
+
+        <section class="section contact-section" id="contact">
+
+            <div class="contact-card">
+
+                <span class="section-label">04 / GET IN TOUCH</span>
+
+                <h2>
+                    Let's Create Something
+                    <span class="gradient-text">Amazing.</span>
+                </h2>
+
+                <p>
+                    Have an opportunity, an idea, or just want to connect?
+                    I'd love to hear from you.
+                </p>
+
+                <a href="mailto:manupriyamanjunatha2004@gmail.com"
+                   class="primary-button contact-main-button">
+                    Say Hello <span>↗</span>
+                </a>
+
+                <div class="contact-details">
+
+                    <a href="mailto:manupriyamanjunatha2004@gmail.com">
+                        <span class="contact-icon">✉</span>
+                        <div>
+                            <small>EMAIL ME</small>
+                            <strong>manupriyamanjunatha2004@gmail.com</strong>
+                        </div>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/manupriya-mogaveer/"
+                       target="_blank" rel="noopener noreferrer">
+                        <span class="contact-icon">in</span>
+                        <div>
+                            <small>CONNECT ON</small>
+                            <strong>LinkedIn</strong>
+                        </div>
+                    </a>
+
+                    <a href="https://github.com/Manupriya963"
+                       target="_blank" rel="noopener noreferrer">
+                        <span class="contact-icon">⌘</span>
+                        <div>
+                            <small>EXPLORE MY CODE</small>
+                            <strong>GitHub</strong>
+                        </div>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <a href="#home" class="footer-logo">
+            MANUPRIYA<span class="pink">.</span>
+        </a>
+
+        <p>Designed with passion. Built with purpose.</p>
+
+        <p class="copyright">
+            © 2026 Manupriya. All Rights Reserved.
+        </p>
+
+    </footer>
 
 </body>
 </html>
